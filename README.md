@@ -1,71 +1,55 @@
-# Getting Started with Create React App
+# Shopping Cart React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple shopping cart built with React and the Context API. Add or remove items and the total price and item count update straight away.
 
-## Available Scripts
+![Shopping cart home page](docs/screenshots/home.png)
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Add and remove items from the product cards
+- Total price and item count always visible at the top
+- Cart window showing each item, its quantity and its cost
+- Clear the cart from the window, or use Reset on the main page
+- Shared cart state with the Context API and a custom `useValue` hook
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Cart
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+![Cart window](docs/screenshots/cart.png)
 
-### `npm test`
+## Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Part | Technology |
+| --- | --- |
+| UI | React 18 (Create React App) |
+| State | Context API, `useState` |
+| Styling | CSS Modules |
 
-### `npm run build`
+## Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+You need [Node.js](https://nodejs.org) installed.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/ParmodKumar28/Shopping-Cart-React.git
+cd Shopping-Cart-React
+npm install
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Open `http://localhost:3000` in your browser.
 
-### `npm run eject`
+To change the products, edit `src/data/itemData.js`.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Project Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── components/       # Navbar, Items, ItemCard, CartModal
+├── data/itemData.js  # Sample products
+├── styles/           # CSS Modules
+├── itemContext.js    # Cart state and the useValue hook
+└── App.js
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Author
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# Shopping-Cart-React" 
+**Parmod Kumar** – [@ParmodKumar28](https://github.com/ParmodKumar28)
